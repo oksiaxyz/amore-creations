@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --color-warm-cream: #FFF9F5;
+  --color-surface: #FFFFFF;
+  --color-primary-pink: #E8A0BF;
+  --color-deep-rose: #C75B7A;
+  --color-rose-gold: #D4A373;
+  --color-text-dark: #2D2D2D;
+  --color-text-light: #6B6B6B;
+  --color-accent: #F5E6CC;
+  --color-heart-red: #E85D75;
+}
+
+@theme {
+  --color-warm-cream: #FFF9F5;
+  --color-surface: #FFFFFF;
+  --color-primary-pink: #E8A0BF;
+  --color-deep-rose: #C75B7A;
+  --color-rose-gold: #D4A373;
+  --color-text-dark: #2D2D2D;
+  --color-text-light: #6B6B6B;
+  --color-accent: #F5E6CC;
+  --color-heart-red: #E85D75;
+  
+  --font-family-heading: 'Playfair Display', serif;
+  --font-family-body: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-body);
+  color: var(--color-text-dark);
+  background-color: var(--color-warm-cream);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+}
+
+html {
+  scroll-behavior: smooth;
+}
